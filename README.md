@@ -10,16 +10,17 @@
 
 Rozszerzenie do Chrome, które pozwala wybrać, jakie kategorie ogłoszeń widzisz w zakładce [OLX → Oddam za darmo](https://www.olx.pl/oddam-za-darmo/) — bo OLX nie daje tam żadnych filtrów. Odznaczasz np. **Zwierzęta** w popupie, a ich ogłoszenia znikają z listy, bez odświeżania strony.
 
-<table>
-  <tr>
-    <td align="center"><b>Przed</b> — wszystkie kategorie</td>
-    <td align="center"><b>Po</b> — „Zwierzęta” odznaczone</td>
-  </tr>
-  <tr>
-    <td><img src="screenshots/before.png" alt="Lista ogłoszeń z kategorii Oddam za darmo, na górze same psy i koty"></td>
-    <td><img src="screenshots/after.png" alt="Ta sama lista po ukryciu kategorii Zwierzęta"></td>
-  </tr>
-</table>
+<p align="center"><b>Przed</b> — wszystkie kategorie</p>
+
+<p align="center">
+  <img src="screenshots/before.png" alt="Lista ogłoszeń z kategorii Oddam za darmo, na górze same psy i koty" width="720" style="max-width: 100%; height: auto;">
+</p>
+
+<p align="center"><b>Po</b> — „Zwierzęta” odznaczone</p>
+
+<p align="center">
+  <img src="screenshots/after.png" alt="Ta sama lista po ukryciu kategorii Zwierzęta" width="720" style="max-width: 100%; height: auto;">
+</p>
 
 ## Wymagania
 
@@ -39,10 +40,12 @@ Następnie kliknij ikonę rozszerzenia, odznacz „Zwierzęta” i wejdź na [ht
 
 Kliknij ikonę rozszerzenia na pasku Chrome. W popupie:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/popup-dark.png">
-  <img src="screenshots/popup-light.png" alt="Popup Szperacza: kategorie w dwóch kolumnach, liczba ukrytych ogłoszeń i przełączniki" width="300" align="right">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="screenshots/popup-dark.png">
+    <img src="screenshots/popup-light.png" alt="Popup Szperacza: kategorie w dwóch kolumnach, liczba ukrytych ogłoszeń i przełączniki" width="300" style="max-width: 100%; height: auto;">
+  </picture>
+</p>
 
 - przełącznik w prawym górnym rogu włącza i wyłącza całe filtrowanie,
 - **zaznaczona** kategoria jest pokazywana, **odznaczona** jest ukrywana,
@@ -54,14 +57,12 @@ Kliknij ikonę rozszerzenia na pasku Chrome. W popupie:
 **Kliknięcie plakietki rozwija listę kategorii** z liczbą ogłoszeń w każdej z nich na bieżącej stronie. Kategorie można tam włączać i wyłączać bez otwierania popupu (zmiany zapisują się tak samo jak w popupie); `Esc` zwija listę. Gdy nic nie jest ukryte, plakietka zostaje jako sama nazwa „Szperacz” ze strzałką, żeby lista kategorii była zawsze pod ręką.
 
 <p align="center">
-  <img src="screenshots/counter-open.png" alt="Rozwinięta plakietka Szperacza na liście ogłoszeń OLX: kategorie z liczbą ogłoszeń i checkboxami" width="720">
+  <img src="screenshots/counter-open.png" alt="Rozwinięta plakietka Szperacza na liście ogłoszeń OLX: kategorie z liczbą ogłoszeń i checkboxami" width="720" style="max-width: 100%; height: auto;">
 </p>
 
 Domyślnie wszystkie kategorie są zaznaczone (widoczne), więc żeby coś ukryć — odznacz to w popupie.
 
 Zmiany działają od razu, bez odświeżania strony. Ustawienia są zapamiętane w `chrome.storage.sync`, więc synchronizują się między Twoimi urządzeniami z Chrome.
-
-<br clear="right">
 
 ## Prywatność
 
